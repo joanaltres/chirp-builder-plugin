@@ -1,0 +1,11 @@
+{
+  "name": "chirp-builder",
+  "owner": { "name": "Chirp Builder", "url": "https://www.chirpbuilder.com" },
+  "plugins": [
+    {
+      "name": "chirp-builder",
+      "source": "./claude/chirp-builder",
+      "description": "Move your Custom GPTs into Chirp Builder as private Chirps."
+    }
+  ]
+}

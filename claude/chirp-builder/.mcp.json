@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "chirp-builder": {
+      "type": "http",
+      "url": "https://www.chirpbuilder.com/mcp/import"
+    }
+  }
+}

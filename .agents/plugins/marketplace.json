@@ -1,0 +1,19 @@
+{
+  "name": "chirp-builder",
+  "owner": {
+    "name": "Chirp Builder",
+    "url": "https://www.chirpbuilder.com"
+  },
+  "plugins": [
+    {
+      "name": "chirp-builder",
+      "source": "./codex/chirp-builder",
+      "description": "Move your Custom GPTs into Chirp Builder as private Chirps.",
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

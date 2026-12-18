@@ -1,0 +1,10 @@
+{
+  "name": "chirp-builder",
+  "version": "1.0.6",
+  "description": "Move your Custom GPTs into Chirp Builder: connects your AI app to your Chirp Builder account and imports GPT folders from your computer as private Chirps, one at a time.",
+  "author": {
+    "name": "Chirp Builder",
+    "url": "https://www.chirpbuilder.com"
+  },
+  "homepage": "https://www.chirpbuilder.com"
+}
