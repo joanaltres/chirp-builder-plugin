@@ -1,6 +1,6 @@
 {
   "name": "chirp-builder",
-  "version": "1.0.6",
+  "version": "1.0.7",
   "description": "Move your Custom GPTs into Chirp Builder as private Chirps, one at a time.",
   "author": {
     "name": "Chirp Builder",

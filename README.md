@@ -27,7 +27,7 @@ When Chirp Builder asks what the app may do, choose **Create and edit**. The imp
 
 1. `/plugin marketplace add joanaltres/chirp-builder-plugin`
 2. `/plugin install chirp-builder@chirp-builder`
-3. Run `/mcp`, choose **chirp-builder** and sign in to Chirp Builder.
+3. Run `/mcp`, choose the **chirp-builder** entry (it may show as `plugin:chirp-builder:chirp-builder`) and sign in to Chirp Builder.
 
 **Claude Code in VS Code:** type `/plugins` to open **Manage plugins**, add `joanaltres/chirp-builder-plugin` on the **Marketplaces** tab, install **chirp-builder** from the **Plugins** tab, then run `/mcp` and sign in to Chirp Builder.
 
@@ -47,4 +47,4 @@ Codex without plugins (for example the IDE extension): copy `skills/import-gpts-
 - **Claude's Cowork:** it can work with files on your computer, but it's not tested yet. Its uploads need network access to `www.chirpbuilder.com` and to Chirp Builder's file storage.
 - **Codex:** its default sandbox has no network. When it asks to run the upload command, approve it, or allow network access.
 - **claude.ai on the web, the Claude desktop Chat tab, and ChatGPT's chat (on the web or in the desktop app):** they can't read a folder on your computer. Attach each GPT's files in the chat, or prepare your GPT folders by hand and use **Import** in Chirp Builder instead (the Import page explains how).
-- **Reading PDFs and Word files:** once Chirp Builder's file uploads are turned on, your AI app uploads each original file and Chirp Builder reads it, so your computer needs no extra tools. Until then, your AI app reads each file itself and sends its text, which is slower, and pictures over about 20 KB are listed for you to add in Chirp Builder.
+- **Reading PDFs and Word files:** your AI app uploads each original file and Chirp Builder reads it, so your computer needs no extra tools. An app that can't run the upload command reads each file itself and sends its text instead, which is slower, and pictures over about 20 KB are listed for you to add in Chirp Builder.
